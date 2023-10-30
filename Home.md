@@ -22,3 +22,7 @@ For documentation, see https://gitlab.com/mguler/lane_cluster.
   - `8888` (2nd number): the port to be forwarded (the port specified for Jupyter)
   - `username`: your username
   - `lanec1.compbio.cs.cmu.edu`: head node
+
+# Update GCC/G++
+## Procedure
+`conda install gcc_linux-64 gxx_linux-64`
